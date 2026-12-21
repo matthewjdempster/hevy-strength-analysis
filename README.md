@@ -1,8 +1,17 @@
 # Does My Training Work? A Hypothesis-Testing Case Study in R
 
-An end-to-end analysis of my own gym data, exported from the Hevy workout app: **704 logged sets across 36 workouts (7 Feb – 3 Jun 2026)**.
+**Matthew Dempster** · matthewjdempster303@gmail.com
 
-A single-person case study testing six hypotheses about strength training, using the statistical methods from my Advanced Data Analytics for Business module.
+A four-month self-tracking study (February to June 2026). I logged every set I lifted in the Hevy app, **704 sets across 36 workouts**, then tested six hypotheses about my training using the statistical methods from my Advanced Data Analytics for Business module.
+
+**Key results**
+- My strength rose by about **0.6% a week** across all lifts (multilevel model, p = 0.03), roughly 10% over the study period.
+- A 3-week break in the middle of the study acted as a **natural experiment**: it had no measurable effect on strength (Wilcoxon signed-rank, p = 0.76).
+- **PCA and k-means clustering** showed that three of my workout labels ("Push", "Pull" and "Chest & back") described essentially the same session.
+
+**Why it matters beyond the gym:** the same methods answer everyday business questions. A before-and-after test (H4) is how you evaluate a price change or a campaign, and clustering (H6) is how you segment customers by what they actually do rather than how they are labelled.
+
+**If I ran the study again:** I'd plan it as a true experiment, for example alternating two training programmes in set blocks so the comparison is controlled. I'd also run it for longer to increase statistical power, and log effort (RPE) for every set.
 
 ## Hypotheses and results
 
