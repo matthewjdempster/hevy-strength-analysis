@@ -61,7 +61,7 @@ Significance level α = 0.05.
 1. Download or clone this repository.
 2. Open `analysis.R` in RStudio and click **Source**.
 
-That's all. The script finds its own folder and installs any missing packages the first time it runs. Charts appear in the Plots pane and are saved to `outputs/`. (Opening `hevy-strength-analysis.Rproj` first also works.)
+The script finds its own folder and installs any missing packages the first time it runs. Charts appear in the Plots pane and are saved to `outputs/`. (Opening `hevy-strength-analysis.Rproj` first also works.)
 
 From a terminal: `Rscript analysis.R`
 
