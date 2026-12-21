@@ -1,0 +1,7 @@
+hypothesis,test,result,p_value,decision
+H1: Strength increased over time,Multilevel model (log e1RM ~ weeks + (1 | exercise)),+0.62% per week,0.03,Reject H0
+H2: More rest days improve performance,"Multilevel model (+ rest days, controlling for time)",+0.74% per rest day,0.23,Fail to reject H0
+H3: Reps fall across sets (fatigue),Friedman test,Mean reps 9.31 / 9.11 / 8.95,<0.001,Reject H0
+H4: The 3-week break reduced strength,Wilcoxon signed-rank (paired t-test as check),Median change +0.0% (14 lifts),0.76,Fail to reject H0
+H5: More frequent lifts improve faster,Spearman correlation,rho = -0.10 (15 lifts),0.64,Fail to reject H0
+H6: My session labels match what I actually did,"PCA + k-means clustering, Fisher's exact test (exploratory)",5 clusters; Adjusted Rand Index = 0.37,<0.001,Reject H0

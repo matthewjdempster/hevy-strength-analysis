@@ -1,0 +1,11 @@
+variable,PC1,PC2,PC3
+sets_Shoulders,0.46,-0.03,-0.05
+sets_Biceps & forearms,0.43,-0.22,0.03
+mean_reps,0.39,-0.04,-0.26
+sets_Core,0.37,0.27,0.42
+mean_weight,-0.32,0.45,0.2
+sets_Chest,-0.27,-0.2,0.37
+duration_min,0.26,-0.05,0.67
+sets_Back,-0.24,-0.32,0.3
+sets_Legs,0.12,0.59,0.11
+sets_Triceps,0.04,-0.42,0.17
