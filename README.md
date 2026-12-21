@@ -24,7 +24,7 @@ Significance level α = 0.05.
 | H3 | Reps fall across sets at the same weight (fatigue) | Friedman test, 105 exercise-sessions | Mean reps 9.31 → 9.11 → 8.95; Kendall's W = 0.09 | < 0.001 | Reject H₀ |
 | H4 | A 3-week break (19 Feb – 10 Mar) reduced strength | Wilcoxon signed-rank, 14 paired lifts (paired t-test as check) | Median change 0.0% | 0.76 | Fail to reject H₀ |
 | H5 | Lifts trained more often improve faster | Spearman correlation, 15 lifts | ρ = −0.10 | 0.64 | Fail to reject H₀ |
-| H6 | My session labels match the training I actually did *(exploratory)* | PCA + k-means clustering (35 sessions), Fisher's exact test | 5 clusters; Adjusted Rand Index = 0.37 | < 0.001 | Reject H₀ |
+| H6 | My session labels match the training I actually did | PCA + k-means clustering (35 sessions), Fisher's exact test | 5 clusters; Adjusted Rand Index = 0.37 | < 0.001 | Reject H₀ |
 
 **What this means**
 - **H1:** across all lifts together, strength rose by about 0.6% a week, roughly 10% over the 4 months. Using log(e1RM) makes the effect a percentage, so light and heavy lifts can be compared on one scale.
